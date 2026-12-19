@@ -1,0 +1,19 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Raw data (top-level folders only): download from Harvard Dataverse (TEP) or request from iTrust (SWaT)
+/TEP/
+/swat/
+/SWaT/
+/data/
+
+# Third-party papers, drafts and reviews
+/Papers/
+
+# Python and OS clutter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store

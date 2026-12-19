@@ -1,0 +1,1 @@
+{"model": "claude-opus-4-8", "draw": 0, "stop_reason": "end_turn", "response": "{\"variables\": [{\"index\": 10, \"downstream_confidence\": 0.3}, {\"index\": 16, \"downstream_confidence\": 0.5}, {\"index\": 20, \"downstream_confidence\": 0.7}, {\"index\": 24, \"downstream_confidence\": 0.75}], \"most_likely_origin\": 10}"}
